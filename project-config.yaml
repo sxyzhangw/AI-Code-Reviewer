@@ -1,0 +1,105 @@
+# AI代码审查工具 - 项目配置
+# 用于追踪项目进度和关键信息
+
+project:
+  name: "AI Code Reviewer"
+  description: "基于DashScope API的智能代码审查工具"
+  status: "in_progress"
+  started: "2026-06-09"
+  
+progress:
+  completed_steps:
+    - step: 1
+      name: "环境配置与API测试"
+      status: "completed"
+      key_files:
+        - "test_api.py"
+        - ".env"
+        - "requirements.txt"
+      
+    - step: 2
+      name: "代码审查核心功能开发"
+      status: "completed"
+      key_files:
+        - "code_reviewer.py"
+        - "utils/review_prompts.py"
+        - "utils/__init__.py"
+      
+    - step: 3
+      name: "多种审查模式实现"
+      status: "completed"
+      key_files:
+        - "step3_review_modes.py"
+        - "sample_codes.py"
+  
+  next_step:
+    step: 4
+    name: "错误处理和流式输出"
+    description: "实现重试机制、流式响应、优雅降级"
+  
+  pending_steps:
+    - step: 5
+      name: "命令行交互界面"
+    - step: 6
+      name: "测试优化与Git上传"
+
+tech_stack:
+  api: "DashScope (通义千问)"
+  model: "qwen-plus"
+  temperature: 0.3
+  libraries:
+    - "dashscope==1.14.1"
+    - "python-dotenv==1.0.1"
+    - "rich==13.7.1"
+
+features:
+  review_modes:
+    - name: "quick"
+      description: "快速审查,发现主要问题"
+    - name: "deep"
+      description: "深度审查,全面分析6个维度"
+    - name: "security"
+      description: "安全检查,检测安全漏洞"
+    - name: "style"
+      description: "风格检查,代码规范性"
+  
+  capabilities:
+    - "代码字符串审查"
+    - "文件审查"
+    - "批量文件审查"
+    - "多语言支持"
+    - "美化输出"
+
+git:
+  platform: "Gitee"
+  repo_name: "ai-code-reviewer"
+  username: "sxyz-zsx"
+  status: "not_created"
+
+environment:
+  python_version: "3.8+"
+  os: "Windows 25H2"
+  ide: "Qoder"
+  workspace: "e:\\qoder-demoit\\ai-demo\\project4-code-reviewer"
+
+api_config:
+  key_file: ".env"
+  key_variable: "DASHSCOPE_API_KEY"
+  key_format: "sk-xxxxxxxxxxxxxxxx"
+  status: "configured"
+
+key_concepts:
+  - "Prompt Engineering - 多维度审查Prompt设计"
+  - "模板化管理 - 4种审查模式模板"
+  - "批量处理 - 多文件审查支持"
+  - "Rich UI - 终端美化输出"
+  - "错误处理 - 重试机制与降级策略(待实现)"
+
+next_actions:
+  - "完成Step 4: 错误处理与流式输出"
+  - "完成Step 5: 命令行交互界面"
+  - "完成Step 6: 测试优化"
+  - "创建Gitee仓库并上传"
+
+# 更新时请修改日期
+last_updated: "2026-06-09"
